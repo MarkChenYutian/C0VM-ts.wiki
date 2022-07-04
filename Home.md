@@ -22,7 +22,7 @@ This project contains multiple GitHub Repositories, shown as follow:
 
   [MarkChenYutian/c0vm-ts-bc0-syntax (github.com)](https://github.com/MarkChenYutian/c0vm-ts-bc0-syntax)
 
-### C0VM.ts Configurations
+### C0VM.ts Configurations - [[Link | C0VM.ts Configurations]]
 
 C0VM.ts have a series of configurable settings defined by global variables and initialized in `./src/index.tsx`.
 
