@@ -6,13 +6,19 @@
 
 ## 📦Developer Guide
 
-### C0VM.ts Core
+### C0VM.ts Core - [[Link | C0VM.ts Core]]
 
 Implemented inside path `./src/vm_core/`, the C0 Virtual Machine is the core of this project. However, since the C0 byte code contains pointer arithmetic, we can't emulate the C0 struct using TypeScript object.
 
 Specifically, we need to use `ArrayBuffer` in JavaScript to emulate the heap memory (allocated memory) in C0. This makes the C0VM.ts very different from original C0VM in C0 Language.
 
 This documentation will provide detailed explanation of the design of C0VM.ts.
+
+### C0VM.ts Native Functions
+
+Implemented in path `./src/vm_core/native`, the native functions allow C0VM to do many interesting and useful things (like printing to `stdout`!).
+
+This documentation will provide detailed explanation on how we transcribe C Native Functions works into TypeScript. We will also show the native functions we planned to implement and our progress on them.
 
 ### C0VM.ts Runtime-Type Inference
 
