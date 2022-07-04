@@ -24,6 +24,11 @@ To change the configuration, change the assignment of global variables in `web_m
 | `UI_MSG_ID`\*            | `string`                      | The ID of HTMLElement that shows all the output messages (ok, warn and error). |
 | `UI_DEBUG_OUTPUT_ID`\*   | `string`                      | The ID of HTMLElement that act as the output of debug console. |
 |                          |                               |                                                              |
+| `UI_ERR_DISPLAY_TIME_SEC` | `number`                      | The number of seconds an `error` notification will be placed on screen |
+| `UI_WARN_DISPLAY_TIME_SEC` | `number`                      | The number of seconds an `warn` notification will be placed on screen |
+| `UI_OK_DISPLAY_TIME_SEC` | `number`                      | The number of seconds an `ok` notification will be placed on screen |
+|                          |                               |                                                              |
+|                          |                               |                                                              |
 | `C0_ENVIR_MODE`          | `"web"`                       | Legacy configuration. This project used to be able to compile into a node.js CLI application. *Should not be used anymore.* |
 | `C0_MAX_RECURSION`       | `number`                      | The maximum level of recursion allowed. Exceeding this recursion level (having function stack greater than this size) will lead to `c0_memory_error`. |
 |                          |                               |                                                              |
