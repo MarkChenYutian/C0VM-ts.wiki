@@ -42,7 +42,7 @@ Implemented in path `./src/vm_core/native`, the native functions allow C0VM to d
 
 This documentation will provide detailed explanation on how we transcribe C Native Functions works into TypeScript. We will also show the native functions we planned to implement and our progress on them.
 
-### C0VM.ts Runtime-Type Inference
+### C0VM.ts Runtime Type Inference [[Link | C0VM.ts Runtime Type Inference]]
 
 Since we are using `ArrayBuffer` to emulate the heap memory, we need to have the type message of each variable to display them properly to users. (We don't want to show a raw byte array to user!)
 
@@ -52,13 +52,13 @@ However, it is possible for us to reconstruct some traces of type information fr
 
 This documentation will provide detailed explanation on how this is done, and the situation that we can't resolve the conflict.
 
-### C0VM.ts Front-end GUI
+### C0VM.ts Front-end GUI 
 
 Originally, we used vanilla HTML and JavaScript to create a front-end experience. However, with the growing complexity of this project, we decided to transplant the project front-end into React framework.
 
 In this documentation, we will explain the structure of this project's front-end.
 
-### C0VM.ts Editor
+### C0VM.ts Editor [[Link | C0VM.ts Editor]]
 
 To create a good user experience, we also need to implement a well-developed code editor alongside the C0VM. By using the `CodeMirror 6` editor and developing a series of extensions for this project, we provide some basic debugger feature, syntax highlighting and other editor features to the code editor.
 
