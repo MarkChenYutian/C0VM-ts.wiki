@@ -6,6 +6,28 @@
 
 ## 📦Developer Guide
 
+### C0VM.ts Project Structure
+
+This project contains multiple GitHub Repositories, shown as follow:
+
+* **C0VM-ts** is the main repository of this project, it contains the `C0VM` frontend GUI and the actual code of `C0VM`.
+
+  [MarkChenYutian/C0VM-ts (github.com)](https://github.com/MarkChenYutian/C0VM-ts)
+
+* **C0VM-ts-server** is the backend server that receives `C0` source code and compile it to `bc0` bytecode for the frontend C0VM to execute.
+
+  [MarkChenYutian/C0VM-ts-server (github.com)](https://github.com/MarkChenYutian/C0VM-ts-server)
+
+* **C0VM-ts-bc0-syntax** is the parser-generator configuration for `bc0` bytecode file format. It's build product is used to perform syntax highlighting in the code editor of C0VM-ts.
+
+  [MarkChenYutian/c0vm-ts-bc0-syntax (github.com)](https://github.com/MarkChenYutian/c0vm-ts-bc0-syntax)
+
+### C0VM.ts Configurations
+
+C0VM.ts have a series of configurable settings defined by global variables and initialized in `./src/index.tsx`.
+
+This documentation will show all the global configurations and explain the use of them.
+
 ### C0VM.ts Core - [[Link | C0VM.ts Core]]
 
 Implemented inside path `./src/vm_core/`, the C0 Virtual Machine is the core of this project. However, since the C0 byte code contains pointer arithmetic, we can't emulate the C0 struct using TypeScript object.
@@ -14,7 +36,7 @@ Specifically, we need to use `ArrayBuffer` in JavaScript to emulate the heap mem
 
 This documentation will provide detailed explanation of the design of C0VM.ts.
 
-### C0VM.ts Native Functions
+### C0VM.ts Native Functions - [[Link | C0VM.ts Native Functions]]
 
 Implemented in path `./src/vm_core/native`, the native functions allow C0VM to do many interesting and useful things (like printing to `stdout`!).
 
